@@ -1,0 +1,30 @@
+DE,ARTE HD
+PN,19700
+SC,0000
+PS,8240
+OL,1,
+OL,2,        CM   HOLD TESTSEITE
+OL,3,
+OL,4,
+OL,5,HOLD OFF          HOLD ON       CONTROL
+OL,6,
+OL,7,ZWQ^               Q^       GRED GRAPH
+OL,8,ZWM^               M^     L GDBL.HGHT
+OL,9,
+OL,10,ZWL^               L^       GNOR. HGHT
+OL,11,ZW]^               ]^     \ GNEW BG.
+OL,12,ZW\^               \^       GBLACK BG.
+OL,13,ZWK^               K^        START BOX
+OL,14,ZWJ^               J^        END BOX
+OL,15,ZWX^               X^       GCONCEAL
+OL,16,ZWH^               H^       IFLASH
+OL,17,ZWI^               I^        STEADY
+OL,18,ZWZ^               Z^       GSEP.GR.
+OL,19,ZWY^               Y^       GCONT.GR.
+OL,20,ZW^^               ^^        HOLD
+OL,21,ZW_^               _^        RELEASE
+OL,22,ZWA^               A^        A
+OL,23,ZWA^              WA^       GALPHA
+OL,24,
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF
