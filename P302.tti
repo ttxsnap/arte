@@ -3,6 +3,8 @@ PN,30200
 SC,0000
 PS,8240
 OL,1,A]G@      FREITAG 18. DEZEMBER
+OL,2,
+OL,3,
 OL,4, 12.25BStadt Land Kunst ............ 315
 OL,5,
 OL,6, 13.10BStadt Land Kunst Spezial .... 316
@@ -21,7 +23,6 @@ OL,18, 18.35BAuf den Spuren des Polarforschers
 OL,19,      BCharcot                  B... 322
 OL,20,
 OL,21, 19.20AARTE Journal ................ 323
-OL,22,
 OL,23,A]GG                      WEITER ... 303
 OL,24,
 OL,26,@pdLYxt
