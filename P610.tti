@@ -2,6 +2,7 @@ DE,ARTE HD
 PN,61000
 SC,0000
 PS,8240
+OL,1,
 OL,2,B ] @             MAGAZIN
 OL,3,
 OL,4, BSTADT LAND KUNST
@@ -24,4 +25,5 @@ OL,20,
 OL,21,
 OL,22,
 OL,23,B ] @MONTAG 21. DEZEMBER   G ] @07.20
-OL,24,
+OL,26,@
+FL,1FF,1FF,1FF,1FF,1FF,1FF

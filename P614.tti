@@ -2,6 +2,7 @@ DE,ARTE HD
 PN,61400
 SC,0000
 PS,8240
+OL,1,
 OL,2,B ] @          DOKUMENTATION
 OL,3,
 OL,4, BSKANDINAVIEN
@@ -24,4 +25,5 @@ OL,20,  21. Dezember bis zur
 OL,21,  Mitternachtssonne im Fr}hsommer.
 OL,22,
 OL,23,B ] @MONTAG 21. DEZEMBER   G ] @10.35
-OL,24,
+OL,26,@
+FL,1FF,1FF,1FF,1FF,1FF,1FF

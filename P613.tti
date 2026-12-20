@@ -2,6 +2,7 @@ DE,ARTE HD
 PN,61300
 SC,0000
 PS,8240
+OL,1,
 OL,2,B ] @          DOKUMENTATION
 OL,3,
 OL,4, BNATURWUNDER DES NORDENS
@@ -24,4 +25,5 @@ OL,20,  wogen fluoreszierende Seefedern in
 OL,21,  der Str|mung.
 OL,22,
 OL,23,B ] @MONTAG 21. DEZEMBER   G ] @09.45
-OL,24,
+OL,26,@
+FL,1FF,1FF,1FF,1FF,1FF,1FF

@@ -2,6 +2,7 @@ DE,ARTE HD
 PN,62100
 SC,0000
 PS,8240
+OL,1,
 OL,2,B ] @          DOKUMENTATION
 OL,3,
 OL,4, BMAGISCHES ISLAND
@@ -24,4 +25,5 @@ OL,20,  unerwarteten Artenvielfalt und den
 OL,21,  spektakul{ren Landschaften der Insel.
 OL,22,
 OL,23,B ] @MONTAG 21. DEZEMBER   G ] @17.50
-OL,24,
+OL,26,@
+FL,1FF,1FF,1FF,1FF,1FF,1FF

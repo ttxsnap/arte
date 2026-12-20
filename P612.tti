@@ -2,6 +2,7 @@ DE,ARTE HD
 PN,61200
 SC,0000
 PS,8240
+OL,1,
 OL,2,B ] @          DOKUMENTATION
 OL,3,
 OL,4, BNATURWUNDER DES NORDENS
@@ -24,5 +25,5 @@ OL,20,  Skandinaviens. Ein wilde Kreatur, um
 OL,21,  die sich jede Menge Mythen ranken.
 OL,22,
 OL,23,B ] @MONTAG 21. DEZEMBER   G ] @08.55
-OL,24,
 OL,26,@nDLXrp
+FL,1FF,1FF,1FF,1FF,1FF,1FF

@@ -2,6 +2,7 @@ DE,ARTE HD
 PN,60800
 SC,0000
 PS,8240
+OL,1,
 OL,2,A ] @            REPORTAGE
 OL,3,
 OL,4, A360` REPORTAGE
@@ -24,4 +25,5 @@ OL,20,  daran nicht ganz unschuldig: das
 OL,21,  baskische Kintoa-Schwein ...
 OL,22,
 OL,23,A ] @MONTAG 21. DEZEMBER   G ] @05.55
-OL,24,
+OL,26,@
+FL,1FF,1FF,1FF,1FF,1FF,1FF
