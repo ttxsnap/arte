@@ -2,7 +2,6 @@ DE,ARTE HD
 PN,34500
 SC,0000
 PS,8240
-OL,1,
 OL,2,B ] @             MAGAZIN
 OL,3,  Wh:  J   keine
 OL,4, B28 MINUTEN
@@ -25,5 +24,6 @@ OL,20,
 OL,21,
 OL,22,
 OL,23,B ] @DONNERSTAG 11. DEZEMBEG ] @04.05
+OL,24,
 OL,26,@sDN\rbuDEJrr
 FL,4FF,4FF,4FF,4FF,4FF,4FF
