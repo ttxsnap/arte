@@ -2,8 +2,8 @@ DE,ARTE HD
 PN,19700
 SC,0000
 PS,8240
+OL,1,
 OL,2,        CM   HOLD TESTSEITE
-OL,3,
 OL,4,
 OL,5,HOLD OFF          HOLD ON       CONTROL
 OL,6,
@@ -25,4 +25,5 @@ OL,21,ZW_^               _^        RELEASE
 OL,22,ZWA^               A^        A
 OL,23,ZWA^              WA^       GALPHA
 OL,24,
+OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF

@@ -4,7 +4,6 @@ SC,0000
 PS,8240
 OL,1,F]DM             ARTE+7
 OL,2,
-OL,3,
 OL,4, Folgende Sendungen sind nach Erstaus-
 OL,5, strahlung 7 Tage lang kostenlos im
 OL,6, Internet unter www.arte.tv verf}gbar:
@@ -26,3 +25,5 @@ OL,21,
 OL,22,
 OL,23,F]  D
 OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF
