@@ -1,29 +1,61 @@
 DE,ARTE HD
-PN,10700
-SC,0000
+PN,10701
+SC,0001
 PS,8240
-OL,1,Qppppppppppppppppppppppppppppppppppppppp
+CT,8,T
+OL,1,QpppppppppppppppppppppppppppppppppG 1/3
 OL,2,A]G                      Aus aller Welt
 OL,3,Q                       ################
-OL,4,FBahn: Reparaturen an Unfallstelle
-OL,5,
-OL,6,GNach dem t|dlichen ICE-Unfall auf einer
-OL,7,Gwichtigen innerdeutschen Zugverkehrs-
-OL,8,Gachse sind Reparaturarbeiten an der Un-
-OL,9,Gfallstelle bei Potsdam n|tig. Auf einer
-OL,10,GL{nge von circa 600 Metern m}ssten rund
-OL,11,G1.000 Schwellen erneuert sowie Arbeiten
-OL,12,Gan der Leit- und Sicherungstechnik aus-
-OL,13,Ggef}hrt werden, teilte die Deutsche
-OL,14,GBahn mit.
-OL,15,
-OL,16,GDie Arbeiten dauern mehrere Tage. Wegen
-OL,17,Gder Sperrung beider Gleise sollen die
-OL,18,GZ}ge des Fernverkehrs in beide
-OL,19,GRichtungen }ber eine Umleitungsstrecke
-OL,20,Gfahren. Am Samstag war ein ICE in ein
-OL,21,GAuto auf einem Bahn}bergang gerast.
+OL,4,FZahl der Suizide gestiegen
+OL,6,GDie Zahl der Suizide ist in Deutschland
+OL,7,Gerneut gestiegen. 2025 nahmen sich
+OL,8,G11.330 Menschen das Leben, das waren
+OL,9,G9,3 % mehr als im Vorjahr und 15,6 %
+OL,10,Gmehr als im Durchschnitt der vergange-
+OL,11,Gnen zehn Jahre, wie das Statistische
+OL,12,GBundesamt mitteilte.
+OL,14,GUm knapp 50 % nahm demnach vor allem
+OL,15,Gdie Zahl der Selbstt|tungen mithilfe
+OL,16,Gvon Arzneimitteln zu. Eine Ursache da-
+OL,17,Gf}r d}rfte die wachsende Zahl assis-
+OL,18,Gtierter Suizide sein, die seit 2020
+OL,19,Gnicht mehr strafbar sind. Hilfe bei
+OL,20,GSuizidgedanken bietet die Hotline: 0800
+OL,21,G/ 1110111 oder 0800 / 1110222
 OL,22,Q#######################################
 OL,23, ]bernahme vom ARD Text
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,10702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,QpppppppppppppppppppppppppppppppppG 2/3
+OL,2,A]G                      Aus aller Welt
+OL,3,Q                       ################
+OL,4,FHilfsangebote
+OL,6,G- "Nummer gegen Kummer": Kinder- und
+OL,7,GJugendtelefon - erreichbar montags bis
+OL,8,Gsamstags von 14 bis 20 Uhr unter 11 6
+OL,9,G111 oder 0800/111 0 333
+OL,11,GMuslimisches Seelsorge-Telefon "MuTeS":
+OL,12,G030/44 35 09 821 - 24 Stunden
+OL,13,Gerreichbar, auch auf T}rkisch.
+OL,15,G- U25-Chatberatung der Caritas: anonym
+OL,16,Gund kostenlose Beratung f}r Menschen
+OL,17,Gbis 25 Jahre.
+OL,19,G- Jugendnotmail: anonyme und kostenlose
+OL,20,GChatberatung f}r Jugendliche bis 19 J.
+OL,22,Q#######################################
+OL,23, ]bernahme vom ARD Text
+PN,10703
+SC,0003
+PS,8240
+CT,8,T
+OL,1,QpppppppppppppppppppppppppppppppppG 3/3
+OL,2,A]G                      Aus aller Welt
+OL,3,Q                       ################
+OL,4,FHilfsangebote
+OL,6,G- Eine ]bersicht weiterer Angebote hat
+OL,7,Gdie Deutsche Gesellschaft f}r Suizid-
+OL,8,Gpr{vention unter suizidprophylaxe.de
+OL,22,Q#######################################
+OL,23, ]bernahme vom ARD Text
