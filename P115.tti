@@ -1,30 +1,36 @@
 DE,ARTE HD
-PN,11500
-SC,0000
+PN,11501
+SC,0001
 PS,8240
-OL,1,Qppppppppppppppppppppppppppppppppppppppp
+CT,8,T
+OL,1,QpppppppppppppppppppppppppppppppppG 1/2
 OL,2,A]G                      Aus aller Welt
 OL,3,Q                       ################
 OL,4,FAntike G{rten f}r Klimaschutz
-OL,5,
 OL,6,GForscher wollen mit Wissen aus Pompeji
 OL,7,GGro~st{dte klimafest machen. Im Rahmen
-OL,8,Gdes Projekts "Pomona" wollen Fachleute
+OL,8,Gdes Projekts "Pomona" werden Fachleute
 OL,9,Gaus Kulturwissenschaft, Arch{ologie und
 OL,10,GLandschaftsg{rtnerei die antiken Gar-
-OL,11,Gtenkenntnisse untersuchen, teilte die
-OL,12,GHumboldt-Universit{t zu Berlin mit.
-OL,13,
-OL,14,GVon Interesse sei etwa, wie die Einwoh-
-OL,15,Gner Pompejis die knappe Ressource Was-
-OL,16,Gser nutzten und inwiefern die G{rten
-OL,17,Gdie angrenzenden Wohnr{ume k}hlten. Die
-OL,18,GStadt am Fu~e des Vesuvs ging nach ei-
-OL,19,Gnem Vulkanausbruch im Jahr 79 unter.
-OL,20,GF}nf G{rten im Arch{ologischen Park
-OL,21,Gwurden f}r die Analyse ausgew{hlt.
+OL,11,Gtenkenntnisse untersuchen, das teilte
+OL,12,Gdie Humboldt-Universit{t zu Berlin mit.
+OL,15,GVon Interesse sei etwa, wie die Einwoh-
+OL,16,Gner Pompejis die knappe Ressource Was-
+OL,17,Gser nutzten und inwiefern die G{rten
+OL,18,Gdie angrenzenden Wohnr{ume k}hlten. Die
+OL,19,GStadt am Fu~e des Vesuvs ging nach ei-
+OL,20,Gnem Vulkanausbruch im Jahr 79 unter.
+OL,21,GF}nf G{rten im Arch{ologischen Park
 OL,22,Q#######################################
 OL,23, ]bernahme vom ARD Text
-OL,24,
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,11502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,QpppppppppppppppppppppppppppppppppG 2/2
+OL,2,A]G                      Aus aller Welt
+OL,3,Q                       ################
+OL,4,FAntike G{rten f}r Klimaschutz
+OL,5,Gwurden f}r die Analyse ausgew{hlt.
+OL,22,Q#######################################
+OL,23, ]bernahme vom ARD Text
