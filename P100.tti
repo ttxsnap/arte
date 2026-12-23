@@ -4,43 +4,12 @@ SC,0000
 PS,8240
 CT,8,T
 OL,1, ]Q      h4
-OL,2, ]Q.#} %k7hw{4 AIn unserer Mediathek
-OL,3, ]Q~#  *5*5T  Anoch verf}gbar .....381
-OL,4,W#######################################
-OL,5,A]G300 HEUTE ABEND
-OL,6,       Michael Jackson's This Is It
-OL,7,      G(Dokumentarfilm) ............F325
-OL,8,
-OL,9,A]G381 MEDIATHEK HIGHLIGHTS
-OL,10,      Ein unm|glicher Zufall
-OL,11,      (Verf}gbar bis 20. Januar)
-OL,12,
-OL,13,      Titanic - Die Nacht der Katastroph
-OL,14,
-OL,15,A]G112 NACHRICHTEN       116 KULTUR
-OL,16, Guatemala: Abschied von Asturias ..F118
-OL,17, U2 er|ffnen Hall of Fame-Show .....F119
-OL,18, Kids' Choice Awards f}r BTS .......F120
-OL,19,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,20,A]G23.30 CYNDI LAUPER..............F327
-OL,21,A]G
-OL,22,A]G01.05 Im Sog der Sucht-Maschine F328
-OL,23,A]G
-OL,24,
-OL,28,@sC|g@A@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,10002
-SC,0000
-PS,8240
-CT,8,T
-OL,1, ]Q      h4
 OL,2, ]Q.#} %k7hw{4 A200 TV-SERVICE
 OL,3, ]Q~#  *5*5T  A201 WIEDERHOLUNGEN
 OL,4,W#######################################
 OL,5,A]G300 HEUTE ABEND
-OL,6,       Michael Jackson's This Is It
-OL,7,      G(Dokumentarfilm) ............F325
+OL,6,       Das Geheimnis des gelben Zimmers
+OL,7,      G(Spielfilm) .................F325
 OL,8,
 OL,9,A]G380 HIGHLIGHTS DER WOCHE
 OL,10,      Rebecca
@@ -53,9 +22,40 @@ OL,16, Wissen und Umwelt: Nachrichten
 OL,17,
 OL,18,
 OL,19,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,20,A]G23.30 CYNDI LAUPER..............F327
+OL,20,A]G
 OL,21,A]G
-OL,22,A]G01.05 Im Sog der Sucht-Maschine F328
+OL,22,A]G      G Jetzt: Zwischenprogramm
+OL,23,A]G
+OL,24,
+OL,28,@sC|g@A@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,10002
+SC,0000
+PS,8240
+CT,8,T
+OL,1, ]Q      h4
+OL,2, ]Q.#} %k7hw{4 AIn unserer Mediathek
+OL,3, ]Q~#  *5*5T  Anoch verf}gbar .....381
+OL,4,W#######################################
+OL,5,A]G300 HEUTE ABEND
+OL,6,       Das Geheimnis des gelben Zimmers
+OL,7,      G(Spielfilm) .................F325
+OL,8,
+OL,9,A]G381 MEDIATHEK HIGHLIGHTS
+OL,10,      Ein unm|glicher Zufall
+OL,11,      (Verf}gbar bis 20. Januar)
+OL,12,
+OL,13,      Titanic - Die Nacht der Katastroph
+OL,14,
+OL,15,A]G112 NACHRICHTEN       116 KULTUR
+OL,16, Guatemala: Abschied von Asturias ..F118
+OL,17, U2 er|ffnen Hall of Fame-Show .....F119
+OL,18, Kids' Choice Awards f}r BTS .......F120
+OL,19,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,20,A]G
+OL,21,A]G
+OL,22,A]G      G Jetzt: Zwischenprogramm
 OL,23,A]G
 OL,24,
 OL,28,@sC|g@A@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
