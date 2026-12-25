@@ -2,7 +2,6 @@ DE,ARTE HD
 PN,34500
 SC,0000
 PS,8240
-OL,1,
 OL,2,B ] @             MAGAZIN
 OL,3,  Wh:  J   keine
 OL,4, B28 MINUTEN
@@ -15,6 +14,7 @@ OL,10,  Polit-Magazin, montags bis
 OL,11,  donnerstags moderiert von Elisabeth
 OL,12,  Quin, freitags und samstags von
 OL,13,  Renaud Dely.
+OL,14,
 OL,15,
 OL,16,
 OL,17,
