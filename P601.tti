@@ -3,6 +3,8 @@ PN,60100
 SC,0000
 PS,8240
 OL,1,A]G@      MONTAG 28. DEZEMBER
+OL,2,
+OL,3,
 OL,4, 05.00BZU TISCH .................... 607
 OL,5,
 OL,6, 05.30BZU TISCH .................... 608
@@ -23,6 +25,5 @@ OL,20, 10.25BVATIKANSTADT. EIN HAUCH VON
 OL,21,      BEWIGKEIT                 B... 614
 OL,22,
 OL,23,A]GG                      WEITER ... 602
-OL,24,
 OL,26,@
 FL,1FF,1FF,1FF,1FF,1FF,1FF
