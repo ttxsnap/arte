@@ -2,18 +2,18 @@
  "service": "ARTE HD",
  "pid": 5114,
  "pages": 143,
- "subpages": 152,
+ "subpages": 151,
  "hex_pages": [
   "1F0",
   "1F1",
   "1F2"
  ],
- "saved": "2026-12-31T10:42:50+0000",
+ "saved": "2026-12-31T16:58:54+0000",
  "header": {
   "page": "100",
-  "raw": "100  \u0001ARTE \u0007Do 31.12.26\u000711:42:36"
+  "raw": "100  \u0001ARTE \u0007Do 31.12.26\u000717 58 41"
  },
- "x26_pages": 139,
+ "x26_pages": 121,
  "rolling_pages": [
   "100"
  ],
